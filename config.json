@@ -1,5 +1,5 @@
 [
-  { "name": "Celcat", "envName": "CELCAT_URL", "filterUEs": [] },
+  { "name": "Celcat", "envName": "CELCAT_URL", "filterUEs": ["4TIN302U", "4TIN303U", "4TIN310U", "4TIN311U", "4TPY307U", "4TTV316U", "4TTV326U", "4TIN403U", "4TIN402U", "4TIN408U", "4TIN410U", "4TTV426U", "4TTVP31U"] },
   {
     "name": "Examen",
     "envName": "EXAMEN_URL",
