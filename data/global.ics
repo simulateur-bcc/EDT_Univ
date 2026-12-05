@@ -1,0 +1,2509 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+NAME:EDT_Université
+X-WR-CALNAME:EDT_Université
+BEGIN:VEVENT
+UID:Celcat_543a92e9-f669-473c-b448-28d2f1475c81
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; HARRISON Anne-Claire
+ \; A21/ Salle 150
+LOCATION:A21/ Salle 150
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: HARRISON Anne-Claire\; Room: A21/ Salle 150
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_3925978c-9364-4733-ba47-ac2fe1dcafeb
+SEQUENCE:0
+DTSTAMP:20261207T160000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T172000Z
+SUMMARY:Cours\; 4TPY307U Nouvelles Technologies Quantiques\; 4TTVA41U Nouv
+ elles Technologies Quantiques\; IN301A\; MA301A\; MI301A\; PC301A\; PHY301
+ A\; DARTOIS Stéphane \; A33/ Grand Amphithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TPY307U Nouvelles Technologie
+ s Quantiques\; 4TTVA41U Nouvelles Technologies Quantiques\; Group: IN301A\
+ ; MA301A\; MI301A\; PC301A\; PHY301A\; Staff: DARTOIS Stéphane \; Room: A
+ 33/ Grand Amphithéâtre de Mathématiques
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9ad76730-f4b3-4c2b-ad89-cc4596fc1c9c
+SEQUENCE:0
+DTSTAMP:20261214T160000Z
+DTSTART:20261214T160000Z
+DTEND:20261214T172000Z
+SUMMARY:Cours\; 4TPY307U Nouvelles Technologies Quantiques\; 4TTVA41U Nouv
+ elles Technologies Quantiques\; IN301A\; MA301A\; MI301A\; PC301A\; PHY301
+ A\; DARTOIS Stéphane
+DESCRIPTION:Event category: Cours\; Module: 4TPY307U Nouvelles Technologie
+ s Quantiques\; 4TTVA41U Nouvelles Technologies Quantiques\; Group: IN301A\
+ ; MA301A\; MI301A\; PC301A\; PHY301A\; Staff: DARTOIS Stéphane
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_87d99a90-8685-4b6f-9597-c3aded2ac067
+SEQUENCE:0
+DTSTAMP:20261211T143000Z
+DTSTART:20261211T143000Z
+DTEND:20261211T155000Z
+SUMMARY:TD Machine\; 4TIN310U Réseau\; IN301A4\; BONICHON Nicolas\; CREMI
+  - Bât. A28 Salle 105
+LOCATION:CREMI - Bât. A28 Salle 105
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN310U Réseau\; Group:
+  IN301A4\; Staff: BONICHON Nicolas\; Room: CREMI - Bât. A28 Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_370e9c1d-091e-46a3-a728-1c46130e72e1
+SEQUENCE:0
+DTSTAMP:20261211T130000Z
+DTSTART:20261211T130000Z
+DTEND:20261211T142000Z
+SUMMARY:TD Machine\; 4TIN310U Réseau\; IN301A4\; BONICHON Nicolas\; CREMI
+  - Bât. A28 Salle 208
+LOCATION:CREMI - Bât. A28 Salle 208
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN310U Réseau\; Group:
+  IN301A4\; Staff: BONICHON Nicolas\; Room: CREMI - Bât. A28 Salle 208
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_17e5e1be-58ab-42d1-b1ea-4668b35e75f9
+SEQUENCE:0
+DTSTAMP:20261208T100000Z
+DTSTART:20261208T100000Z
+DTEND:20261208T112000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; IN301A4\; IN301A5\;
+  IN301A6\; BERGER Héléna\; BONICHON Nicolas\; ESNARD Aurelien\; WACRENIE
+ R Pierre-Andre\; besoin de 4 salles\; CREMI - Bât. A28 Salle 101\; CREMI 
+ - Bât. A28 Salle 102\; CREMI - Bât. A28 Salle 103\; CR...
+LOCATION:CREMI - Bât. A28 Salle 101\; CREMI - Bât. A28 Salle 102\; CREMI
+  - Bât. A28 Salle 103\; CREMI - B��t. A28 Salle 104
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: IN301A4\; IN301A5\; IN301A6\; Staff: BERGER Héléna\; BON
+ ICHON Nicolas\; ESNARD Aurelien\; WACRENIER Pierre-Andre\; Room: CREMI - B
+ ât. A28 Salle 101\; CREMI - Bât. A28 Salle 102\; CREMI - Bât. A28 Salle
+  103\; CREMI - Bât. A28 Salle 104\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5a673c9c-fe9c-4e97-b7a9-5c36f8a5c42a
+SEQUENCE:0
+DTSTAMP:20261209T130000Z
+DTSTART:20261209T130000Z
+DTEND:20261209T155000Z
+SUMMARY:TD Machine\; 4TIN303U Programmation C\; IN301A4\; RIXTE Alice\; CR
+ EMI - Bât. A28 Salle 102
+LOCATION:CREMI - Bât. A28 Salle 102
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN303U Programmation C\
+ ; Group: IN301A4\; Staff: RIXTE Alice\; Room: CREMI - Bât. A28 Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_0fd27716-8d02-4dd3-b90a-119f33305205
+SEQUENCE:0
+DTSTAMP:20261209T100000Z
+DTSTART:20261209T100000Z
+DTEND:20261209T112000Z
+SUMMARY:TD Machine\; 4TIN311U  Proba\, Statistiques et Combinatoire\; IN30
+ 1A4\; RIXTE Alice\; A21/ Salle 303
+LOCATION:A21/ Salle 303
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN311U  Proba\, Statist
+ iques et Combinatoire\; Group: IN301A4\; Staff: RIXTE Alice\; Room: A21/ S
+ alle 303
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ff17ac04-84a5-48ce-af68-b56e9ded7f3d
+SEQUENCE:0
+DTSTAMP:20261209T083000Z
+DTSTART:20261209T083000Z
+DTEND:20261209T095000Z
+SUMMARY:TD\; 4TIN311U  Proba\, Statistiques et Combinatoire\; IN301A4\; RI
+ XTE Alice\; A21/ Salle 303
+LOCATION:A21/ Salle 303
+DESCRIPTION:Event category: TD\; Module: 4TIN311U  Proba\, Statistiques et
+  Combinatoire\; Group: IN301A4\; Staff: RIXTE Alice\; Room: A21/ Salle 303
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c72b37ce-432f-49de-8bd5-e73525628310
+SEQUENCE:0
+DTSTAMP:20261210T100000Z
+DTSTART:20261210T100000Z
+DTEND:20261210T112000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA301A\; IN30
+ 1A\; MI301A\; ESNARD Aurelien\; soutien\nBesoin de 2 salles\n\; CREMI - B
+ ât. A28 Salle 102\; CREMI - Bât. A28 Salle 103
+LOCATION:CREMI - Bât. A28 Salle 102\; CREMI - Bât. A28 Salle 103
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA301A\; IN301A\; MI301A\; Staff: ESNARD Aurelien\; 
+ Room: CREMI - Bât. A28 Salle 102\; CREMI - Bât. A28 Salle 103\; Notes: s
+ outien\nBesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_82923847-3584-431f-860c-86f513b55da2
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; PLASKETT Joanne\; A2
+ 1/ Salle 306
+LOCATION:A21/ Salle 306
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: PLASKETT Joanne\; Room: A21/ Salle 306
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_622e79be-24e9-4814-9b76-d6cd017ea0a0
+SEQUENCE:0
+DTSTAMP:20270120T100000Z
+DTSTART:20270120T100000Z
+DTEND:20270120T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_4a9a730f-2bad-47c4-a947-e1cc6f631bd2
+SEQUENCE:0
+DTSTAMP:20270127T100000Z
+DTSTART:20270127T100000Z
+DTEND:20270127T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e2e3002c-9944-4d74-94d8-af3af9313bb0
+SEQUENCE:0
+DTSTAMP:20270111T083000Z
+DTSTART:20270111T083000Z
+DTEND:20270111T095000Z
+SUMMARY:Cours\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF401A\;
+  MI401A\; A22/Amphithéâtre Alfred WEGENER
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN403U Projets technologique
+ s\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: A22/Amphithéâtre Alfr
+ ed WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_72f7c9b5-9952-45ed-943b-a4ed8cf704a1
+SEQUENCE:0
+DTSTAMP:20270125T083000Z
+DTSTART:20270125T083000Z
+DTEND:20270125T095000Z
+SUMMARY:Cours\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF401A\;
+  MI401A\; A22/Amphithéâtre Henri POINCARE
+LOCATION:A22/Amphithéâtre Henri POINCARE
+DESCRIPTION:Event category: Cours\; Module: 4TIN403U Projets technologique
+ s\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: A22/Amphithéâtre Henr
+ i POINCARE
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_7ad7a1ec-5f05-491f-88e3-53ad7946cbe4
+SEQUENCE:0
+DTSTAMP:20270208T130000Z
+DTSTART:20270208T130000Z
+DTEND:20270208T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_a741f39b-ed65-4700-9685-04fe16271e10
+SEQUENCE:0
+DTSTAMP:20270215T130000Z
+DTSTART:20270215T130000Z
+DTEND:20270215T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_aa9a8042-8229-4348-a826-201ea996dd1d
+SEQUENCE:0
+DTSTAMP:20270301T130000Z
+DTSTART:20270301T130000Z
+DTEND:20270301T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_fe77c1a7-c096-48a5-87aa-5f970b164fb2
+SEQUENCE:0
+DTSTAMP:20270308T130000Z
+DTSTART:20270308T130000Z
+DTEND:20270308T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_83ee239c-6dfc-49af-a331-0ac6c0f94077
+SEQUENCE:0
+DTSTAMP:20270315T130000Z
+DTSTART:20270315T130000Z
+DTEND:20270315T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_cd995a93-df19-461d-9f42-6f6184f9cf49
+SEQUENCE:0
+DTSTAMP:20270322T130000Z
+DTSTART:20270322T130000Z
+DTEND:20270322T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5cbae97a-ac12-411f-b7f8-890a95ce5d81
+SEQUENCE:0
+DTSTAMP:20270405T120000Z
+DTSTART:20270405T120000Z
+DTEND:20270405T132000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b8260e33-279a-4eb5-a189-91d6810cc8f7
+SEQUENCE:0
+DTSTAMP:20270412T120000Z
+DTSTART:20270412T120000Z
+DTEND:20270412T132000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_2661c748-65c5-4650-9ed1-34bfcb0f8f71
+SEQUENCE:0
+DTSTAMP:20270414T090000Z
+DTSTART:20270414T090000Z
+DTEND:20270414T102000Z
+SUMMARY:Examen TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A
+ \; INF401A\; MI401A\; besoin de 15 salles PT2\; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: Examen TD Machine\; Module: 4TIN403U Projets t
+ echnologiques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bâ
+ t. A28 - En attente de salle\; Notes: besoin de 15 salles PT2
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c8779fc9-7072-47d9-a68e-19cb92d12a05
+SEQUENCE:0
+DTSTAMP:20270122T130000Z
+DTSTART:20270122T130000Z
+DTEND:20270122T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_1a511c3d-37f1-4b0a-b4da-01599502e6b0
+SEQUENCE:0
+DTSTAMP:20270129T130000Z
+DTSTART:20270129T130000Z
+DTEND:20270129T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d9d219a2-238c-4777-bc60-987ac98a5c4b
+SEQUENCE:0
+DTSTAMP:20270205T130000Z
+DTSTART:20270205T130000Z
+DTEND:20270205T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_39d8c578-ceee-4df0-b740-3021f15c6713
+SEQUENCE:0
+DTSTAMP:20270212T130000Z
+DTSTART:20270212T130000Z
+DTEND:20270212T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_93dde654-1f8f-42a1-ac9e-87850eea75da
+SEQUENCE:0
+DTSTAMP:20270219T130000Z
+DTSTART:20270219T130000Z
+DTEND:20270219T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_8943e564-b816-4b64-acf0-7123bb9c95ea
+SEQUENCE:0
+DTSTAMP:20270305T130000Z
+DTSTART:20270305T130000Z
+DTEND:20270305T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d464502a-7c23-461b-b7c5-648eb7f93e7f
+SEQUENCE:0
+DTSTAMP:20270312T130000Z
+DTSTART:20270312T130000Z
+DTEND:20270312T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_7cacc1ba-9dad-4daf-b46c-6ba307da2023
+SEQUENCE:0
+DTSTAMP:20270319T130000Z
+DTSTART:20270319T130000Z
+DTEND:20270319T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_22068325-63b4-4a80-875b-368a7696faaa
+SEQUENCE:0
+DTSTAMP:20270326T130000Z
+DTSTART:20270326T130000Z
+DTEND:20270326T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_8016fb55-657b-410c-9870-b51f5f299bce
+SEQUENCE:0
+DTSTAMP:20270308T083000Z
+DTSTART:20270308T083000Z
+DTEND:20270308T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_86c23cec-5938-4405-bda8-a6a1862242af
+SEQUENCE:0
+DTSTAMP:20270315T083000Z
+DTSTART:20270315T083000Z
+DTEND:20270315T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_001dd99c-9b3b-415b-86fe-965d01562921
+SEQUENCE:0
+DTSTAMP:20270322T083000Z
+DTSTART:20270322T083000Z
+DTEND:20270322T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_8ef5241d-f1d4-45d2-884e-6309bd49cbf8
+SEQUENCE:0
+DTSTAMP:20270405T073000Z
+DTSTART:20270405T073000Z
+DTEND:20270405T085000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_1c6450e2-bddb-4683-a687-efcb82d8889e
+SEQUENCE:0
+DTSTAMP:20270112T070000Z
+DTSTART:20270112T070000Z
+DTEND:20270112T082000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A33/ Grand Amphithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A33/ Grand Amph
+ ithéâtre de Mathématiques
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_3d8a01b7-257f-4f63-9918-233ff88c4321
+SEQUENCE:0
+DTSTAMP:20270113T100000Z
+DTSTART:20270113T100000Z
+DTEND:20270113T112000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A33/ Grand Amphithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A33/ Grand Amph
+ ithéâtre de Mathématiques
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_cab34616-f293-4d97-bb7b-efb924773f2f
+SEQUENCE:0
+DTSTAMP:20270402T120000Z
+DTSTART:20270402T120000Z
+DTEND:20270402T132000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_28963155-f3a8-4556-b546-11702cb1c38a
+SEQUENCE:0
+DTSTAMP:20270409T120000Z
+DTSTART:20270409T120000Z
+DTEND:20270409T132000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF4
+ 01A\; MI401A\;  Soutien \nbesoin de 2 salles \; CREMI - Bât. A28 - En att
+ ente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: CREMI - Bât. A28 
+ - En attente de salle\; Notes:  Soutien \nbesoin de 2 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c6604d12-82a9-45a3-9b89-cbaef6a16455
+SEQUENCE:0
+DTSTAMP:20270122T083000Z
+DTSTART:20270122T083000Z
+DTEND:20270122T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_a738602f-ea4b-492b-a323-bd51a35b7ca5
+SEQUENCE:0
+DTSTAMP:20270129T083000Z
+DTSTART:20270129T083000Z
+DTEND:20270129T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_228c71e2-b83a-4333-9aea-31cade4006f3
+SEQUENCE:0
+DTSTAMP:20270205T083000Z
+DTSTART:20270205T083000Z
+DTEND:20270205T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_f9254eff-89f1-4814-acce-b47c225c71a1
+SEQUENCE:0
+DTSTAMP:20270212T083000Z
+DTSTART:20270212T083000Z
+DTEND:20270212T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_27adbc49-1e1f-4690-b20d-a1737fb659cd
+SEQUENCE:0
+DTSTAMP:20270205T100000Z
+DTSTART:20270205T100000Z
+DTEND:20270205T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_867f7c36-2b23-45c6-a139-8222b8f01031
+SEQUENCE:0
+DTSTAMP:20270212T100000Z
+DTSTART:20270212T100000Z
+DTEND:20270212T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_878d4761-963a-4076-8f26-00ff5177faa0
+SEQUENCE:0
+DTSTAMP:20270219T100000Z
+DTSTART:20270219T100000Z
+DTEND:20270219T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_f9e6e600-b27a-4cfa-a652-9fbac08f787b
+SEQUENCE:0
+DTSTAMP:20270305T100000Z
+DTSTART:20270305T100000Z
+DTEND:20270305T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e96a8450-f1ce-40df-a7a5-b0af672e8b64
+SEQUENCE:0
+DTSTAMP:20270312T100000Z
+DTSTART:20270312T100000Z
+DTEND:20270312T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_67d14f3b-3779-4258-8cda-38030717c922
+SEQUENCE:0
+DTSTAMP:20270319T100000Z
+DTSTART:20270319T100000Z
+DTEND:20270319T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_4fdbe4d5-660b-43cd-9128-0ee1db4828d9
+SEQUENCE:0
+DTSTAMP:20270304T070000Z
+DTSTART:20270304T070000Z
+DTEND:20270304T082000Z
+SUMMARY:DS\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI Fra
+ ncois\; A22/Amphithéâtre Henri POINCARE\; A22/Amphithéâtre Rosalind FR
+ ANKLIN
+LOCATION:A22/Amphithéâtre Henri POINCARE\; A22/Amphithé��tre Rosali
+ nd FRANKLIN
+DESCRIPTION:Event category: DS\; Module: 4TIN408U Architectures Ordinateur
+ s\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre
+  Henri POINCARE\; A22/Amphithéâtre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_200e4ab5-5b64-4526-a8d9-0bdec16a17d5
+SEQUENCE:0
+DTSTAMP:20270111T100000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A33/ Grand Amphithéâtre de Mat
+ hématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A33/ Grand Amphithéâtre de Mathématiques
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_a514ad88-d79d-4b2d-ae73-d7afd099c955
+SEQUENCE:0
+DTSTAMP:20270125T100000Z
+DTSTART:20270125T100000Z
+DTEND:20270125T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b276ce5e-533c-4680-8d40-dad48b095776
+SEQUENCE:0
+DTSTAMP:20270315T100000Z
+DTSTART:20270315T100000Z
+DTEND:20270315T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_6c6e32c5-da95-40ea-a6a5-d471ccfd49bb
+SEQUENCE:0
+DTSTAMP:20270322T100000Z
+DTSTART:20270322T100000Z
+DTEND:20270322T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Charles DARWI
+ N
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Charles DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_71f739c2-8374-452b-b2d7-3bfe490aead1
+SEQUENCE:0
+DTSTAMP:20270405T090000Z
+DTSTART:20270405T090000Z
+DTEND:20270405T102000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A33/ Grand Amphithéâtre de Mat
+ hématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A33/ Grand Amphithéâtre de Mathématiques
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9778640f-7acb-4a3f-8f95-5bda8671dfab
+SEQUENCE:0
+DTSTAMP:20270113T130000Z
+DTSTART:20270113T130000Z
+DTEND:20270113T155000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d6ab8f54-f6bb-4834-bf8b-bd266c7347f6
+SEQUENCE:0
+DTSTAMP:20270120T130000Z
+DTSTART:20270120T130000Z
+DTEND:20270120T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_922bdde1-8d41-41be-9863-33b7e9dbbed3
+SEQUENCE:0
+DTSTAMP:20270127T130000Z
+DTSTART:20270127T130000Z
+DTEND:20270127T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_52bb5195-2806-4269-9396-ee63d176754c
+SEQUENCE:0
+DTSTAMP:20270203T130000Z
+DTSTART:20270203T130000Z
+DTEND:20270203T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e72ec4a2-329e-453b-a61b-43bdf77eb99a
+SEQUENCE:0
+DTSTAMP:20270210T130000Z
+DTSTART:20270210T130000Z
+DTEND:20270210T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b037a3f9-18ed-4624-9e6c-3ff6a5a124d6
+SEQUENCE:0
+DTSTAMP:20270217T130000Z
+DTSTART:20270217T130000Z
+DTEND:20270217T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_db4b44c6-a11b-477a-a61c-f54a4a761b0d
+SEQUENCE:0
+DTSTAMP:20270303T130000Z
+DTSTART:20270303T130000Z
+DTEND:20270303T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c728a745-883a-493a-a782-4a358594c74c
+SEQUENCE:0
+DTSTAMP:20270310T130000Z
+DTSTART:20270310T130000Z
+DTEND:20270310T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_7050773b-af7f-47e6-b02d-86249151ec40
+SEQUENCE:0
+DTSTAMP:20270317T130000Z
+DTSTART:20270317T130000Z
+DTEND:20270317T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_23b34575-37b3-4950-94ac-218230a48dc7
+SEQUENCE:0
+DTSTAMP:20270324T130000Z
+DTSTART:20270324T130000Z
+DTEND:20270324T155000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9719b5e0-cb33-4628-83f8-83815152ffd7
+SEQUENCE:0
+DTSTAMP:20270331T120000Z
+DTSTART:20270331T120000Z
+DTEND:20270331T145000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_07bd725a-3231-444e-8074-af45702805f0
+SEQUENCE:0
+DTSTAMP:20270407T120000Z
+DTSTART:20270407T120000Z
+DTEND:20270407T145000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_22c60e49-49e7-499a-987a-1cb4ec35e46c
+SEQUENCE:0
+DTSTAMP:20270414T120000Z
+DTSTART:20270414T120000Z
+DTEND:20270414T145000Z
+SUMMARY:TD Machine\; 4TIN410U Programmation Orientée Objet\; INF401A4\; C
+ REMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN410U Programmation Or
+ ientée Objet\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de 
+ salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_73c6862e-c25e-43d6-b650-299881860011
+SEQUENCE:0
+DTSTAMP:20270405T150000Z
+DTSTART:20270405T150000Z
+DTEND:20270405T173000Z
+SUMMARY:DS\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object Orie
+ nted Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\; I
+ NF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Charles DARWIN\;
+  A22/Amphithéâtre Thomas EDISON
+LOCATION:A22/Amphithéâtre Charles DARWIN\; A22/Amphithé��tre Thomas
+  EDISON
+DESCRIPTION:Event category: DS\; Module: 4TIN410U Programmation Orientée 
+ Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Orient
+ ée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE Lau
+ rent\; Room: A22/Amphithéâtre Charles DARWIN\; A22/Amphithéâtre Thomas
+  EDISON
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c2c49e82-e621-4938-9c37-5fa2eb0dbd91
+SEQUENCE:0
+DTSTAMP:20270111T070000Z
+DTSTART:20270111T070000Z
+DTEND:20270111T082000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Henri POINCARE
+LOCATION:A22/Amphithéâtre Henri POINCARE
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Henri POINCARE
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_0e6ba3ac-3064-43d3-a9e7-9622618092c7
+SEQUENCE:0
+DTSTAMP:20270125T070000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T082000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Henri POINCARE
+LOCATION:A22/Amphithéâtre Henri POINCARE
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Henri POINCARE
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9127d792-0847-4786-ae38-0e6e6bd52a2f
+SEQUENCE:0
+DTSTAMP:20270201T083000Z
+DTSTART:20270201T083000Z
+DTEND:20270201T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_741b7327-68d7-4856-a8ef-e14d01b6bdd2
+SEQUENCE:0
+DTSTAMP:20270208T083000Z
+DTSTART:20270208T083000Z
+DTEND:20270208T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_34f5c038-e36e-4776-a7cf-0cefc75720a0
+SEQUENCE:0
+DTSTAMP:20270215T083000Z
+DTSTART:20270215T083000Z
+DTEND:20270215T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5e77bda8-46c6-4f5d-b94c-c80b11eea24f
+SEQUENCE:0
+DTSTAMP:20270301T083000Z
+DTSTART:20270301T083000Z
+DTEND:20270301T095000Z
+SUMMARY:Cours\; 4TIN408U Architectures Ordinateurs\; INF401A\; PELLEGRINI 
+ Francois\; A22/Amphithéâtre Rosalind FRANKLIN
+LOCATION:A22/Amphithéâtre Rosalind FRANKLIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN408U Architectures Ordinat
+ eurs\; Group: INF401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâ
+ tre Rosalind FRANKLIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e68ed844-140c-4756-9ad5-bf783e5100bf
+SEQUENCE:0
+DTSTAMP:20270114T100000Z
+DTSTART:20270114T100000Z
+DTEND:20270114T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A33/ Grand Amph
+ ithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A33/ Grand Amphithéâtre de Mathématiq
+ ues
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d0538ac2-8feb-454d-bc36-72f0a4a93d00
+SEQUENCE:0
+DTSTAMP:20270128T100000Z
+DTSTART:20270128T100000Z
+DTEND:20270128T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A22/Amphithéâ
+ tre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A22/Amphithéâtre Charles DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_72fc05db-bffb-497a-919b-c7bf74ee0331
+SEQUENCE:0
+DTSTAMP:20270304T100000Z
+DTSTART:20270304T100000Z
+DTEND:20270304T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A33/ Grand Amph
+ ithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A33/ Grand Amphithéâtre de Mathématiq
+ ues
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c5818e94-e1a1-4c04-8c57-de900e11ffa9
+SEQUENCE:0
+DTSTAMP:20270210T070000Z
+DTSTART:20270210T070000Z
+DTEND:20270210T082000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c3b95afb-0501-4957-905c-f5d1217aea17
+SEQUENCE:0
+DTSTAMP:20270317T070000Z
+DTSTART:20270317T070000Z
+DTEND:20270317T082000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c812f831-94e3-4d81-9c24-3cece8fb1ab3
+SEQUENCE:0
+DTSTAMP:20270210T083000Z
+DTSTART:20270210T083000Z
+DTEND:20270210T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e091fb92-a03a-4563-b8b2-efce9b8fc324
+SEQUENCE:0
+DTSTAMP:20270317T083000Z
+DTSTART:20270317T083000Z
+DTEND:20270317T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9763361c-a81d-4a99-b97b-575a28410fc3
+SEQUENCE:0
+DTSTAMP:20270324T070000Z
+DTSTART:20270324T070000Z
+DTEND:20270324T095000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 105
+LOCATION:A29/ Salle 105
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_11601472-f1ff-427c-ab56-daa97a5e094b
+SEQUENCE:0
+DTSTAMP:20270119T160000Z
+DTSTART:20270119T160000Z
+DTEND:20270119T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d6a08271-71c6-47d6-acb2-a073a68fde23
+SEQUENCE:0
+DTSTAMP:20270126T160000Z
+DTSTART:20270126T160000Z
+DTEND:20270126T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_276d320d-4a15-4278-bffe-6e02c6e4b3d8
+SEQUENCE:0
+DTSTAMP:20270202T160000Z
+DTSTART:20270202T160000Z
+DTEND:20270202T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_4f377822-1c32-487f-be6a-85ada3649cd5
+SEQUENCE:0
+DTSTAMP:20270330T150000Z
+DTSTART:20270330T150000Z
+DTEND:20270330T162000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_94acbf3e-d20b-42f4-bf8d-7833d951fae2
+SEQUENCE:0
+DTSTAMP:20270406T150000Z
+DTSTART:20270406T150000Z
+DTEND:20270406T162000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_a571d710-c841-4f28-8c49-d9f88b49e848
+SEQUENCE:0
+DTSTAMP:20270118T160000Z
+DTSTART:20270118T160000Z
+DTEND:20270118T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_dd8cc0dc-c914-4196-a956-4a4ed2155e4d
+SEQUENCE:0
+DTSTAMP:20270204T100000Z
+DTSTART:20270204T100000Z
+DTEND:20270204T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A33/ Grand Amph
+ ithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A33/ Grand Amphithéâtre de Mathématiq
+ ues
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b7c7c46e-0f96-498b-a18f-41672da1135f
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; WILLIAMS Deirdre\; A
+ 21/ Salle 158
+LOCATION:A21/ Salle 158
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: WILLIAMS Deirdre\; Room: A21/ Salle 158
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_4760f9b1-6446-49b5-aa36-b0412d8d99ea
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; BLAIX Suibhne\; A21/
+  Salle 165
+LOCATION:A21/ Salle 165
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: BLAIX Suibhne\; Room: A21/ Salle 165
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_11763ec3-d64b-4da3-8c06-57640af4f3a6
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; HOLLOWAY Ruth\; A21/
+  Salle 162
+LOCATION:A21/ Salle 162
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: HOLLOWAY Ruth\; Room: A21/ Salle 162
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_fbc1c5ae-190e-4465-a517-1e8b08c6b101
+SEQUENCE:0
+DTSTAMP:20261207T122000Z
+DTSTART:20261207T122000Z
+DTEND:20261207T142000Z
+SUMMARY:TD\; 4TTV326U S3 Debate in English\; IN301A\; GANDHI Krupa\; A21/ 
+ Salle 457
+LOCATION:A21/ Salle 457
+DESCRIPTION:Event category: TD\; Module: 4TTV326U S3 Debate in English\; G
+ roup: IN301A\; Staff: GANDHI Krupa\; Room: A21/ Salle 457
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e4c472e8-6255-4d3b-baf5-ed77578bdead
+SEQUENCE:0
+DTSTAMP:20270311T100000Z
+DTSTART:20270311T100000Z
+DTEND:20270311T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A33/ Grand Amph
+ ithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A33/ Grand Amphithéâtre de Mathématiq
+ ues
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_018ded87-1f5b-4fdf-a727-ac7a2172531a
+SEQUENCE:0
+DTSTAMP:20270120T083000Z
+DTSTART:20270120T083000Z
+DTEND:20270120T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_977d266d-ca28-48cc-bc55-0b8f509332fd
+SEQUENCE:0
+DTSTAMP:20270203T083000Z
+DTSTART:20270203T083000Z
+DTEND:20270203T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_733ebd58-7a69-4132-850c-401159ada9a5
+SEQUENCE:0
+DTSTAMP:20270310T083000Z
+DTSTART:20270310T083000Z
+DTEND:20270310T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_e3bf76a7-e685-41fd-a0ae-92add0671a2f
+SEQUENCE:0
+DTSTAMP:20270407T073000Z
+DTSTART:20270407T073000Z
+DTEND:20270407T085000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ca0a4acd-6336-41e0-b4b7-2b14ebf7335c
+SEQUENCE:0
+DTSTAMP:20270127T070000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T095000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 105
+LOCATION:A29/ Salle 105
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_33188d1f-0266-44b9-a916-216150a8e174
+SEQUENCE:0
+DTSTAMP:20270318T100000Z
+DTSTART:20270318T100000Z
+DTEND:20270318T112000Z
+SUMMARY:DS\; 4TIN402U Algo structures données arborescentes\; 4TIN411U Al
+ gorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionnelle
+ \; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc
+DESCRIPTION:Event category: DS\; Module: 4TIN402U Algo structures données
+  arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmique et
+  programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\; St
+ aff: TALBOT Jean-Marc
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b037f053-4ad1-4c19-b81f-46d032c4f0ca
+SEQUENCE:0
+DTSTAMP:20270413T060000Z
+DTSTART:20270413T060000Z
+DTEND:20270413T085000Z
+SUMMARY:Examen TD Machine\; 4TIN402U Algo structures donn��es arboresc
+ entes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmique et programm
+ ation fonctionnelle\; CMI OSIA401A\; INF401A\; MI401A\; DUCHON Philippe\; 
+ GUEORGUIEVA Stefka\; TALBOT Jean-Marc\; ZEITOUN Marc\;...
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: Examen TD Machine\; Module: 4TIN402U Algo stru
+ ctures données arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U A
+ lgorithmique et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401
+ A\; MI401A\; Staff: DUCHON Philippe\; GUEORGUIEVA Stefka\; TALBOT Jean-Mar
+ c\; ZEITOUN Marc\; Room: CREMI - Bât. A28 - En attente de salle\; Notes: 
+ besoin de 12 salles communicantes au maximum
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_166aafc4-a600-4bea-a994-f423bec5663e
+SEQUENCE:0
+DTSTAMP:20261216T070000Z
+DTSTART:20261216T070000Z
+DTEND:20261216T082000Z
+SUMMARY:Examen TD Machine\; 4TIN310U Réseau\; IN301A\; BONICHON Nicolas\;
+  A21/Salle Informatique A\; A21/Salle Informatique B\; CREMI - Bât. A28 S
+ alle 005\; CREMI - Bât. A28 Salle 008\; CREMI - Bât. A28 Salle 009\; CRE
+ MI - Bât. A28 Salle 101\; CREMI - Bât. A28 Salle 102...
+LOCATION:A21/Salle Informatique A\; A21/Salle Informatique B\; CREMI - Bâ
+ t. A28 Salle 005\; CREMI - Bât. A28 Salle 008\; CREMI - Bât. A28 Salle 0
+ 09\; CREMI - Bât. A28 Salle 101\; CREMI - Bât. A28 Salle 102\; CREMI - B
+ ât. A28 Salle 201\; CREMI - Bât. A28 Salle 202\; CREM...
+DESCRIPTION:Event category: Examen TD Machine\; Module: 4TIN310U Réseau\;
+  Group: IN301A\; Staff: BONICHON Nicolas\; Room: A21/Salle Informatique A\
+ ; A21/Salle Informatique B\; CREMI - Bât. A28 Salle 005\; CREMI - Bât. A
+ 28 Salle 008\; CREMI - Bât. A28 Salle 009\; CREMI - Bât. A28 Salle 101\;
+  CREMI - Bât. A28 Salle 102\; CREMI - Bât. A28 Salle 201\; CREMI - Bât.
+  A28 Salle 202\; CREMI - Bât. A28 Salle 207\; CREMI - Bât. A28 Salle 208
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_51845767-32dc-44fe-8678-e0ace95962be
+SEQUENCE:0
+DTSTAMP:20261210T130000Z
+DTSTART:20261210T130000Z
+DTEND:20261210T142000Z
+SUMMARY:Cours/TD\; 4TIN302U Algo des structures données ��lémen\; IN
+ 301A4\; PELLEGRINI Francois\; A22/ Salle 117
+LOCATION:A22/ Salle 117
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN302U Algo des structure
+ s données élémen\; Group: IN301A4\; Staff: PELLEGRINI Francois\; Room: 
+ A22/ Salle 117
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_3d0c98a5-9ddc-43bb-9ae1-3441074afd54
+SEQUENCE:0
+DTSTAMP:20270120T100000Z
+DTSTART:20270120T100000Z
+DTEND:20270120T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_994b06d2-c0e2-4a83-9f1b-062a6dfee139
+SEQUENCE:0
+DTSTAMP:20270127T100000Z
+DTSTART:20270127T100000Z
+DTEND:20270127T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_04b79384-4cf0-434e-8571-74ed2efd2231
+SEQUENCE:0
+DTSTAMP:20261210T143000Z
+DTSTART:20261210T143000Z
+DTEND:20261210T155000Z
+SUMMARY:TD\; 4TIN302U Algo des structures données élémen\; IN301A4\; PE
+ LLEGRINI Francois\; A22/ Salle 117
+LOCATION:A22/ Salle 117
+DESCRIPTION:Event category: TD\; Module: 4TIN302U Algo des structures donn
+ ées élémen\; Group: IN301A4\; Staff: PELLEGRINI Francois\; Room: A22/ S
+ alle 117
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_6710d3d2-8984-4f07-9f35-fede79df2db2
+SEQUENCE:0
+DTSTAMP:20270203T100000Z
+DTSTART:20270203T100000Z
+DTEND:20270203T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_3fe08f12-9ee1-4bdb-a724-e77082393488
+SEQUENCE:0
+DTSTAMP:20270210T100000Z
+DTSTART:20270210T100000Z
+DTEND:20270210T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_0fbdef25-b2ee-4fa7-a3f5-39a8319a370f
+SEQUENCE:0
+DTSTAMP:20270217T100000Z
+DTSTART:20270217T100000Z
+DTEND:20270217T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ae3dc33a-2513-484a-a23a-a9c7a58af6dd
+SEQUENCE:0
+DTSTAMP:20270303T100000Z
+DTSTART:20270303T100000Z
+DTEND:20270303T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_788ff9e9-fdee-4ccf-ae4b-67c140dc5e96
+SEQUENCE:0
+DTSTAMP:20270310T100000Z
+DTSTART:20270310T100000Z
+DTEND:20270310T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b2494bb1-3690-4f6e-af36-586f9ff9cefb
+SEQUENCE:0
+DTSTAMP:20270317T100000Z
+DTSTART:20270317T100000Z
+DTEND:20270317T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_7ff12bf6-7762-4ed8-b06d-6edd536b5b54
+SEQUENCE:0
+DTSTAMP:20270324T100000Z
+DTSTART:20270324T100000Z
+DTEND:20270324T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5c56c1d8-66d1-4f18-9f8e-8d4d4d018982
+SEQUENCE:0
+DTSTAMP:20270331T090000Z
+DTSTART:20270331T090000Z
+DTEND:20270331T102000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_69aac7a9-8730-44f8-9db1-142fa133a763
+SEQUENCE:0
+DTSTAMP:20270407T090000Z
+DTSTART:20270407T090000Z
+DTEND:20270407T102000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; MONTEUX Nathalie\; A21/ Salle 154
+LOCATION:A21/ Salle 154
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: MONTEUX Nathalie\; Room: A
+ 21/ Salle 154
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d3ac653f-0698-4782-8873-0c5cf10f0235
+SEQUENCE:0
+DTSTAMP:20270203T100000Z
+DTSTART:20270203T100000Z
+DTEND:20270203T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_c626c672-c200-4d6c-807b-0c0dc87ee619
+SEQUENCE:0
+DTSTAMP:20270210T100000Z
+DTSTART:20270210T100000Z
+DTEND:20270210T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_237c6058-672a-4298-87de-dba559725717
+SEQUENCE:0
+DTSTAMP:20270217T100000Z
+DTSTART:20270217T100000Z
+DTEND:20270217T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_1850a60f-3d15-4f19-8da9-33d042bf451f
+SEQUENCE:0
+DTSTAMP:20270303T100000Z
+DTSTART:20270303T100000Z
+DTEND:20270303T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_10cf1abb-c58e-4a61-81b6-0ed660505c16
+SEQUENCE:0
+DTSTAMP:20270310T100000Z
+DTSTART:20270310T100000Z
+DTEND:20270310T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_1cf7a4a7-7d48-4584-bd0a-380dd3862bb3
+SEQUENCE:0
+DTSTAMP:20270317T100000Z
+DTSTART:20270317T100000Z
+DTEND:20270317T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_2ca2c32c-64ab-4473-95f8-a62a5e73039f
+SEQUENCE:0
+DTSTAMP:20270324T100000Z
+DTSTART:20270324T100000Z
+DTEND:20270324T112000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_544d6237-c3be-4744-a61c-5dc3dc88c4c3
+SEQUENCE:0
+DTSTAMP:20270331T090000Z
+DTSTART:20270331T090000Z
+DTEND:20270331T102000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_03e84e1e-02df-49db-b2c2-5aa273ca24ba
+SEQUENCE:0
+DTSTAMP:20270407T090000Z
+DTSTART:20270407T090000Z
+DTEND:20270407T102000Z
+SUMMARY:TD\; 4TTV426U S4 Explain in English\; CMI OSIA401A\; INF401A\; MI4
+ 01A\; COCKBURN Sarah\; A21/ Salle 152
+LOCATION:A21/ Salle 152
+DESCRIPTION:Event category: TD\; Module: 4TTV426U S4 Explain in English\; 
+ Group: CMI OSIA401A\; INF401A\; MI401A\; Staff: COCKBURN Sarah\; Room: A21
+ / Salle 152
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5acfa3ce-8cff-4a59-966c-774ea4c759f3
+SEQUENCE:0
+DTSTAMP:20270310T160000Z
+DTSTART:20270310T160000Z
+DTEND:20270310T172000Z
+SUMMARY:Cours\; 4TIN403U Projets technologiques\; CMI OSIA401A\; INF401A\;
+  MI401A\; A22/Amphithéâtre Alfred WEGENER
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN403U Projets technologique
+ s\; Group: CMI OSIA401A\; INF401A\; MI401A\; Room: A22/Amphithéâtre Alfr
+ ed WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_1e4c9399-4d25-4e31-9f6f-00ded2a7777c
+SEQUENCE:0
+DTSTAMP:20270111T130000Z
+DTSTART:20270111T130000Z
+DTEND:20270111T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_30438c9f-082a-40ea-8499-d4efba0629a7
+SEQUENCE:0
+DTSTAMP:20270118T130000Z
+DTSTART:20270118T130000Z
+DTEND:20270118T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_62446df9-615b-4b48-8bdc-537522d0f42f
+SEQUENCE:0
+DTSTAMP:20270125T130000Z
+DTSTART:20270125T130000Z
+DTEND:20270125T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_86406af8-aa8e-4547-8521-de62b548330b
+SEQUENCE:0
+DTSTAMP:20270201T130000Z
+DTSTART:20270201T130000Z
+DTEND:20270201T142000Z
+SUMMARY:TD Machine\; 4TIN403U Projets technologiques\; INF401A4\; INF401A5
+ \; INF401A6\; besoin de 4 salles\; CREMI - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN403U Projets technolo
+ giques\; Group: INF401A4\; INF401A5\; INF401A6\; Room: CREMI - Bât. A28 -
+  En attente de salle\; Notes: besoin de 4 salles
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_05c3949b-3724-4139-a824-6da50ffa37e1
+SEQUENCE:0
+DTSTAMP:20270201T100000Z
+DTSTART:20270201T100000Z
+DTEND:20270201T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_84220654-02eb-4c20-9732-43280f6e3d28
+SEQUENCE:0
+DTSTAMP:20270208T100000Z
+DTSTART:20270208T100000Z
+DTEND:20270208T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_20d58e31-c541-4728-9252-f2a1b4adda66
+SEQUENCE:0
+DTSTAMP:20270215T100000Z
+DTSTART:20270215T100000Z
+DTEND:20270215T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_10faabc8-6261-4a9b-8970-b1e231f768ac
+SEQUENCE:0
+DTSTAMP:20270301T100000Z
+DTSTART:20270301T100000Z
+DTEND:20270301T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ef7a3ac0-2be9-4178-acd8-d6c94cef024f
+SEQUENCE:0
+DTSTAMP:20270308T100000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T112000Z
+SUMMARY:Cours\; 4TIN410U Programmation Orientée Objet\; 4TIN412U Object O
+ riented Programmi\; 4TIN614U Programmation Orientée Objet\; CMI OSIA601A\
+ ; INF401A\; MI601A\; REVEILLERE Laurent\; A22/Amphithéâtre Alfred WEGENE
+ R
+LOCATION:A22/Amphithéâtre Alfred WEGENER
+DESCRIPTION:Event category: Cours\; Module: 4TIN410U Programmation Orient
+ ée Objet\; 4TIN412U Object Oriented Programmi\; 4TIN614U Programmation Or
+ ientée Objet\; Group: CMI OSIA601A\; INF401A\; MI601A\; Staff: REVEILLERE
+  Laurent\; Room: A22/Amphithéâtre Alfred WEGENER
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_eb409f93-4dbf-46c3-86b8-86b7f352c47f
+SEQUENCE:0
+DTSTAMP:20270209T160000Z
+DTSTART:20270209T160000Z
+DTEND:20270209T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_98401eda-261d-4c87-8085-f01edcac9d5a
+SEQUENCE:0
+DTSTAMP:20270216T160000Z
+DTSTART:20270216T160000Z
+DTEND:20270216T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d9ca8140-21d6-43a3-b09d-b7a01e613190
+SEQUENCE:0
+DTSTAMP:20270302T160000Z
+DTSTART:20270302T160000Z
+DTEND:20270302T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_6234542a-402c-480d-b387-9b721c450f29
+SEQUENCE:0
+DTSTAMP:20270309T160000Z
+DTSTART:20270309T160000Z
+DTEND:20270309T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_13a42575-5fe0-482a-9abe-0d73d4ad66ad
+SEQUENCE:0
+DTSTAMP:20270316T160000Z
+DTSTART:20270316T160000Z
+DTEND:20270316T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_6a6568ab-816a-4b06-b71e-a20a2bad799b
+SEQUENCE:0
+DTSTAMP:20270323T160000Z
+DTSTART:20270323T160000Z
+DTEND:20270323T172000Z
+SUMMARY:Cours/TD\; 4TTVP31U Informatique et Société\; IGM401A (ING.MATHS
+ )\; INF401A\; INF601A\; MF401A\; MF601A\; MI401A\; PELLEGRINI Francois\; A
+ 22/Amphithéâtre Charles DARWIN
+LOCATION:A22/Amphithéâtre Charles DARWIN
+DESCRIPTION:Event category: Cours/TD\; Module: 4TTVP31U Informatique et So
+ ciété\; Group: IGM401A (ING.MATHS)\; INF401A\; INF601A\; MF401A\; MF601A
+ \; MI401A\; Staff: PELLEGRINI Francois\; Room: A22/Amphithéâtre Charles 
+ DARWIN
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_302c0597-e0c1-4fb6-994e-c1bca4c25250
+SEQUENCE:0
+DTSTAMP:20270325T100000Z
+DTSTART:20270325T100000Z
+DTEND:20270325T112000Z
+SUMMARY:Cours\; 4TIN402U Algo structures données arborescentes\; 4TIN411U
+  Algorithms Tree Data\; 4TTI404U Algorithmique et programmation fonctionne
+ lle\; CMI OSIA401A\; INF401A\; MI401A\; TALBOT Jean-Marc\; A33/ Grand Amph
+ ithéâtre de Mathématiques
+LOCATION:A33/ Grand Amphithéâtre de Mathématiques
+DESCRIPTION:Event category: Cours\; Module: 4TIN402U Algo structures donn
+ ées arborescentes\; 4TIN411U Algorithms Tree Data\; 4TTI404U Algorithmiqu
+ e et programmation fonctionnelle\; Group: CMI OSIA401A\; INF401A\; MI401A\
+ ; Staff: TALBOT Jean-Marc\; Room: A33/ Grand Amphithéâtre de Mathématiq
+ ues
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_923e1519-2398-473d-ad21-169c87e81048
+SEQUENCE:0
+DTSTAMP:20270219T083000Z
+DTSTART:20270219T083000Z
+DTEND:20270219T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_5045f9b0-c9bd-44ec-bdb2-ca765c5fbc9f
+SEQUENCE:0
+DTSTAMP:20270305T083000Z
+DTSTART:20270305T083000Z
+DTEND:20270305T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_cd21dc1b-24ee-422b-a239-6a27b4859da0
+SEQUENCE:0
+DTSTAMP:20270312T083000Z
+DTSTART:20270312T083000Z
+DTEND:20270312T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b3bda7a9-901f-4554-b6ba-a4600c7b65ff
+SEQUENCE:0
+DTSTAMP:20270319T083000Z
+DTSTART:20270319T083000Z
+DTEND:20270319T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_8d9e3ff2-03d0-4f5a-b4f3-6ca2e14d4c1f
+SEQUENCE:0
+DTSTAMP:20270326T083000Z
+DTSTART:20270326T083000Z
+DTEND:20270326T095000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_2c0841f8-1afe-4104-83cf-f0afe50e73e4
+SEQUENCE:0
+DTSTAMP:20270402T073000Z
+DTSTART:20270402T073000Z
+DTEND:20270402T085000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_56e5945d-ddbd-4bc1-a6f9-8ee0dd210908
+SEQUENCE:0
+DTSTAMP:20270409T073000Z
+DTSTART:20270409T073000Z
+DTEND:20270409T085000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b0c89148-0979-4455-9eba-85217b99ffaf
+SEQUENCE:0
+DTSTAMP:20270416T073000Z
+DTSTART:20270416T073000Z
+DTEND:20270416T085000Z
+SUMMARY:Cours/TD\; 4TIN408U Architectures Ordinateurs\; INF401A4\; A29/ Sa
+ lle 001
+LOCATION:A29/ Salle 001
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN408U Architectures Ordi
+ nateurs\; Group: INF401A4\; Room: A29/ Salle 001
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_564ae664-cf52-4018-92c5-0f329c57adc4
+SEQUENCE:0
+DTSTAMP:20270122T100000Z
+DTSTART:20270122T100000Z
+DTEND:20270122T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ccea698c-c765-4c1e-bedc-3f5bdf5be4fe
+SEQUENCE:0
+DTSTAMP:20270129T100000Z
+DTSTART:20270129T100000Z
+DTEND:20270129T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9e7157a4-b45d-4d86-afdb-299c1846c1e9
+SEQUENCE:0
+DTSTAMP:20270120T070000Z
+DTSTART:20270120T070000Z
+DTEND:20270120T082000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_bc6f16f1-470b-4bd2-8ee0-df492da42097
+SEQUENCE:0
+DTSTAMP:20270203T070000Z
+DTSTART:20270203T070000Z
+DTEND:20270203T082000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_d0b1a469-0289-49c4-ab2d-fb488f63df55
+SEQUENCE:0
+DTSTAMP:20270310T070000Z
+DTSTART:20270310T070000Z
+DTEND:20270310T082000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_ac3c861a-828d-480f-a327-a90deed896d4
+SEQUENCE:0
+DTSTAMP:20270407T060000Z
+DTSTART:20270407T060000Z
+DTEND:20270407T072000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 102
+LOCATION:A29/ Salle 102
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 102
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_b25bdaf1-79ba-4f02-b975-e99d70fab388
+SEQUENCE:0
+DTSTAMP:20270217T070000Z
+DTSTART:20270217T070000Z
+DTEND:20270217T095000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 105
+LOCATION:A29/ Salle 105
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_cad068b0-f96a-45c8-800c-0faccf8a7c1b
+SEQUENCE:0
+DTSTAMP:20270303T070000Z
+DTSTART:20270303T070000Z
+DTEND:20270303T095000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 105
+LOCATION:A29/ Salle 105
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_061f53c1-620e-4599-9759-56a5bb5f0400
+SEQUENCE:0
+DTSTAMP:20270331T060000Z
+DTSTART:20270331T060000Z
+DTEND:20270331T085000Z
+SUMMARY:Cours/TD\; 4TIN402U Algo structures données arborescentes\; 4TIN4
+ 11U Algorithms Tree Data\; INF401A4\; A29/ Salle 105
+LOCATION:A29/ Salle 105
+DESCRIPTION:Event category: Cours/TD\; Module: 4TIN402U Algo structures do
+ nnées arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\; R
+ oom: A29/ Salle 105
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_f3d32b5f-b112-4198-8193-8ecaecd34459
+SEQUENCE:0
+DTSTAMP:20270326T100000Z
+DTSTART:20270326T100000Z
+DTEND:20270326T112000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_56b6e6a4-e1f7-4175-a059-b4f7c2065bb0
+SEQUENCE:0
+DTSTAMP:20270402T090000Z
+DTSTART:20270402T090000Z
+DTEND:20270402T102000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_8f920f31-c3fa-4ca1-8531-6d5f6888a998
+SEQUENCE:0
+DTSTAMP:20270409T090000Z
+DTSTART:20270409T090000Z
+DTEND:20270409T102000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_eb87615b-0067-4af8-b919-928cdeb18eb4
+SEQUENCE:0
+DTSTAMP:20270416T090000Z
+DTSTART:20270416T090000Z
+DTEND:20270416T102000Z
+SUMMARY:TD Machine\; 4TIN408U Architectures Ordinateurs\; INF401A4\; CREMI
+  - Bât. A28 - En attente de salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN408U Architectures Or
+ dinateurs\; Group: INF401A4\; Room: CREMI - Bât. A28 - En attente de sall
+ e
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_9e02abb8-6604-432b-a13c-10fdcb353fdc
+SEQUENCE:0
+DTSTAMP:20270113T070000Z
+DTSTART:20270113T070000Z
+DTEND:20270113T095000Z
+SUMMARY:TD Machine\; 4TIN402U Algo structures données arborescentes\; 4TI
+ N411U Algorithms Tree Data\; INF401A4\; CREMI - Bât. A28 - En attente de 
+ salle
+LOCATION:CREMI - Bât. A28 - En attente de salle
+DESCRIPTION:Event category: TD Machine\; Module: 4TIN402U Algo structures 
+ données arborescentes\; 4TIN411U Algorithms Tree Data\; Group: INF401A4\;
+  Room: CREMI - Bât. A28 - En attente de salle
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Celcat_a1889c0b-f408-4474-9f1c-3dcce72942a0
+SEQUENCE:0
+DTSTAMP:20270415T060000Z
+DTSTART:20270415T060000Z
+DTEND:20270415T100000Z
+SUMMARY:Oraux\; 4TTV426U S4 Explain in English\; INF401A\; A21/ Salle 152\
+ ; A21/ Salle 154\; A21/ Salle 156\; A21/ Salle 158\; A21/ Salle 161\; A21/
+  Salle 162\; A21/ Salle 251\; A21/ Salle 306\; A21/ Salle 455\; A21/ Salle
+  457
+LOCATION:A21/ Salle 152\; A21/ Salle 154\; A21/ Salle 156\; A21/ Salle 158
+ \; A21/ Salle 161\; A21/ Salle 162\; A21/ Salle 251\; A21/ Salle 306\; A21
+ / Salle 455\; A21/ Salle 457
+DESCRIPTION:Event category: Oraux\; Module: 4TTV426U S4 Explain in English
+ \; Group: INF401A\; Room: A21/ Salle 152\; A21/ Salle 154\; A21/ Salle 156
+ \; A21/ Salle 158\; A21/ Salle 161\; A21/ Salle 162\; A21/ Salle 251\; A21
+ / Salle 306\; A21/ Salle 455\; A21/ Salle 457
+CATEGORIES:Celcat
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_3049514@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20261206T225900Z
+DTSTART:20261206T225900Z
+DTEND:20261206T225900Z
+SUMMARY:06 - Rendu Game V1 - Final (deuxième passe) submission is due
+LOCATION:Moodle
+DESCRIPTION:TD6 / Exercice 2.
+CATEGORIES:Moodle
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_3063639@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20261206T225900Z
+DTSTART:20261206T225900Z
+DTEND:20261206T225900Z
+SUMMARY:Retrait du rendu « Serveur Chat » ? se termine
+LOCATION:Moodle
+DESCRIPTION:Suite à la vérification des rendus « Serveur Chat »\, merc
+ i de répondre à cette consultation AVANT LE DIMANCHE 6 DÉCEMBRE 2026 À
+  23H55.\n
+CATEGORIES:Moodle
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_2908571@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20261209T130000Z
+DTSTART:20261209T130000Z
+DTEND:20261209T150000Z
+SUMMARY:Groupe A6
+LOCATION:Moodle
+DESCRIPTION:
+CATEGORIES:Moodle
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_1872179@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20261216T170000Z
+DTSTART:20261216T170000Z
+DTEND:20261216T170000Z
+SUMMARY:Remise du rapport doit être rendu
+LOCATION:Moodle
+DESCRIPTION:
+CATEGORIES:Moodle
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_1872182@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20261216T171000Z
+DTSTART:20261216T171000Z
+DTEND:20261216T171000Z
+SUMMARY:Evaluation de l'UeOP2 se termine
+LOCATION:Moodle
+DESCRIPTION:
+CATEGORIES:Moodle
+END:VEVENT
+BEGIN:VEVENT
+UID:Moodle_342834@moodle.u-bordeaux.fr
+SEQUENCE:0
+DTSTAMP:20270103T225900Z
+DTSTART:20270103T225900Z
+DTEND:20270103T225900Z
+SUMMARY:Exercice 1 (envoyer un mail) submission is due
+LOCATION:Moodle
+DESCRIPTION:
+CATEGORIES:Moodle
+END:VEVENT
+END:VCALENDAR
